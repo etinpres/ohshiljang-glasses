@@ -1,0 +1,6 @@
+.cache/
+node_modules/
+*.aix
+*.zip
+.DS_Store
+__pycache__/

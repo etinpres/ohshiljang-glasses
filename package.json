@@ -1,0 +1,13 @@
+{
+  "name": "ohshiljang-glasses",
+  "private": true,
+  "type": "module",
+  "description": "Osiljang: a voice assistant on Rokid AI glasses with Agora Conversational AI (Physical AI Hackathon Korea 2026)",
+  "scripts": {
+    "start": "node server/main.ts",
+    "test": "CG_LANGS=ko,en,zh node scripts/langs-unit-test.ts && node scripts/langs-unit-test.ts && node scripts/where-test.ts && CG_HERE=venue node scripts/where-test.ts && node scripts/venue-consent-test.mjs && node scripts/net-off-test.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

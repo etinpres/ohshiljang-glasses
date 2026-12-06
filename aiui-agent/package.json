@@ -1,0 +1,8 @@
+{
+  "name": "city-guide",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@yodaos-pkg/agora-aiui-sdk": "github:yodaos-project/agora-aiui-sdk#9f9e300"
+  }
+}
